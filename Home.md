@@ -1,3 +1,13 @@
+To SSH into OpenShift:  
+
+    rhc ssh oakbot
+    cd app-root/data
+
+To install the OpenShift command-line tools
+
+    sudo gem install rhc
+    rhc setup
+
 To create the Android Javadoc ZIP:
 
 1. git clone --depth=1 https://github.com/android/platform_frameworks_base.git
