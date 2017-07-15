@@ -70,3 +70,60 @@ Deleted message:
   }
 }
 ```
+
+Reply
+
+An event type 18 gets broadcast to all rooms the user is in.  But the event type 1 only gets sent to the room the message was posted to.
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 18,
+      "time_stamp" : 1500148961,
+      "content" : "@OakBot Test2",
+      "id" : 77322110,
+      "user_id" : 13379,
+      "target_user_id" : 4258326,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38145271,
+      "parent_id" : 38145269,
+      "show_parent" : true
+    }, {
+      "event_type" : 1,
+      "time_stamp" : 1500148961,
+      "content" : "@OakBot Test2",
+      "id" : 77322111,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38145271,
+      "parent_id" : 38145269,
+      "show_parent" : true
+    } ],
+    "t" : 77322111,
+    "d" : 2
+  },
+  "r139" : {
+    "e" : [ {
+      "event_type" : 18,
+      "time_stamp" : 1500148961,
+      "content" : "@OakBot Test2",
+      "id" : 77322110,
+      "user_id" : 13379,
+      "target_user_id" : 4258326,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38145271,
+      "parent_id" : 38145269,
+      "show_parent" : true
+    } ],
+    "t" : 77322111,
+    "d" : 2
+  }
+}
+```
