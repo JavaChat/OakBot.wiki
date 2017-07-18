@@ -1,79 +1,85 @@
-New message:
+# New message
+
+(event type = 1)
 
 ```json
 {
-  "r1":{
-    "e":[
+  "r1" : {
+    "e" : [
       {
-        "event_type":1,
-        "time_stamp":1498317444,
-        "content":"test",
-        "id":76625573,
-        "user_id":13379,
-        "user_name":"Michael",
-        "room_id":1,
-        "room_name":"Sandbox",
-        "message_id":37799434
+        "event_type" : 1,
+        "time_stamp" : 1498317444,
+        "content" : "test",
+        "id" : 76625573,
+        "user_id" : 13379,
+        "user_name" : "Michael",
+        "room_id" : 1,
+        "room_name" : "Sandbox",
+        "message_id" : 37799434
       }
     ],
-    "t":76625573,
-    "d":1
+    "t" : 76625573,
+    "d" : 1
   }
 }
 ```
 
-Edited message:
+# Message edited
+
+(event type = 2)
 
 ```json
 {
-  "r1":{
-    "e":[
+  "r1" : {
+    "e" : [
       {
-        "event_type":2,
-        "time_stamp":1498317513,
-        "content":"test4",
-        "id":76625602,
-        "user_id":13379,
-        "user_name":"Michael",
-        "room_id":1,
-        "room_name":"Sandbox",
-        "message_id":37799446,
-        "message_edits":1
+        "event_type" : 2,
+        "time_stamp" : 1498317513,
+        "content" : "test4",
+        "id" : 76625602,
+        "user_id" : 13379,
+        "user_name" : "Michael",
+        "room_id" : 1,
+        "room_name" : "Sandbox",
+        "message_id" : 37799446,
+        "message_edits" : 1
       }
     ],
-    "t":76625602,
-    "d":1
+    "t" : 76625602,
+    "d" : 1
   }
 }
 ```
 
-Deleted message:
+# Message deleted
+
+(event type = 10)
 
 ```json
 {
-  "r1":{
-    "e":[
+  "r1" : {
+    "e" : [
       {
-        "event_type":10,
-        "time_stamp":1498317513,
-        "id":76625609,
-        "user_id":13379,
-        "user_name":"Michael",
-        "room_id":1,
-        "room_name":"Sandbox",
-        "message_id":37799446,
-        "message_edits":1
+        "event_type" : 10,
+        "time_stamp" : 1498317513,
+        "id" : 76625609,
+        "user_id" : 13379,
+        "user_name" : "Michael",
+        "room_id" : 1,
+        "room_name" : "Sandbox",
+        "message_id" : 37799446,
+        "message_edits" : 1
       }
     ],
-    "t":76625609,
-    "d":1
+    "t" : 76625609,
+    "d" : 1
   }
 }
 ```
 
-Reply
+# A message was replied to
 
-An event type 18 gets broadcast to all rooms the user is in.  But the event type 1 only gets sent to the room the message was posted to.
+An event with an `event_type` of 18 gets broadcast to all rooms the user is in.  In addition to this, a "new message" event gets sent to the room the message was posted in.
 
 ```json
 {
@@ -124,6 +130,155 @@ An event type 18 gets broadcast to all rooms the user is in.  But the event type
     } ],
     "t" : 77322111,
     "d" : 2
+  }
+}
+```
+
+# A user was mentioned in a message
+
+If multiple mentions exist in the message, only the first mention is considered.
+
+An event with an `event_type` of 8 gets broadcast to all rooms the user is in.  In addition to this, a "new message" event gets sent to the room the message was posted in.
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 8,
+      "time_stamp" : 1500332101,
+      "content" : "One @Oak two @Steven",
+      "id" : 77380914,
+      "user_id" : 13379,
+      "target_user_id" : 4258326,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38175407
+    }, {
+      "event_type" : 1,
+      "time_stamp" : 1500332101,
+      "content" : "One @Oak two @Steven",
+      "id" : 77380916,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38175407
+    } ],
+    "t" : 77380916,
+    "d" : 3
+  },
+  "r23262" : {
+    "e" : [ {
+      "event_type" : 8,
+      "time_stamp" : 1500332101,
+      "content" : "One @Oak two @Steven",
+      "id" : 77380914,
+      "user_id" : 13379,
+      "target_user_id" : 4258326,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38175407
+    } ],
+    "t" : 77380916,
+    "d" : 3
+  }
+}
+```
+
+# Message was starred (or unstarred)
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 6,
+      "time_stamp" : 1493352001,
+      "content" : "<i>&quot;If you don&#39;t have confidence, you&#39;ll always find a way not to win&quot;</i> -Carl Lewis <a href=\"https://theysaidso.com/quote/4sjGQiAAZhY6jCxr6XcV1QeF/carl-lewis-if-you-dont-have-confidence-youll-always-find-a-way-not-to-win\" rel=\"nofollow noopener noreferrer\">(source)</a>",
+      "id" : 77380798,
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 36846665,
+      "message_stars" : 3
+    } ],
+    "t" : 77380798,
+    "d" : 1
+  }
+}
+```
+
+# Message was moved to another room
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 19,
+      "time_stamp" : 1500339864,
+      "content" : "test",
+      "id" : 77383023,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38176379,
+      "moved" : true
+    }, {
+      "event_type" : 1,
+      "time_stamp" : 1500339884,
+      "content" : "&rarr; <i><a href=\"http://chat.stackoverflow.com/transcript/message/38176379#38176379\">1 message</a> moved to <a href=\"http://chat.stackoverflow.com/rooms/48058/trash\">Trash</a></i>",
+      "id" : 77383025,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38176382
+    } ],
+    "t" : 77383026,
+    "d" : 4
+  }
+}
+```
+
+# User entered room
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 3,
+      "time_stamp" : 1500331806,
+      "id" : 77380786,
+      "user_id" : 13379,
+      "target_user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox"
+    } ],
+    "t" : 77380786,
+    "d" : 1
+  }
+}
+```
+
+# User left room
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 4,
+      "time_stamp" : 1500331721,
+      "id" : 77380764,
+      "user_id" : 13379,
+      "target_user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox"
+    } ],
+    "t" : 77380764,
+    "d" : 11
   }
 }
 ```
