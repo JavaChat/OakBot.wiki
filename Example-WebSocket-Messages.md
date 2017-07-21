@@ -79,7 +79,7 @@
 
 # A message was replied to
 
-An event with an `event_type` of 18 gets broadcast to all rooms the user is in.  In addition to this, a "new message" event gets sent to the room the message was posted in.  If a reply was added to an existing message via an edit, then instead of a "new message" event being posted, a "message edited" event is posted (event_type = 2)
+An event with an `event_type` of 18 gets broadcast to all rooms the user is in.  In addition to this, a "new message" event gets sent to the room the message was posted in.
 
 ```json
 {
@@ -130,6 +130,45 @@ An event with an `event_type` of 18 gets broadcast to all rooms the user is in. 
     } ],
     "t" : 77322111,
     "d" : 2
+  }
+}
+```
+
+If a reply was added to an existing message via an edit, then instead of a "new message" event being posted, a "message edited" event is posted (event_type = 2).
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 18,
+      "time_stamp" : 1500669165,
+      "content" : "@OakBot test",
+      "id" : 77539939,
+      "user_id" : 13379,
+      "target_user_id" : 4258326,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38259191,
+      "parent_id" : 38259179,
+      "message_edits" : 1,
+      "show_parent" : true
+    }, {
+      "event_type" : 2,
+      "time_stamp" : 1500669165,
+      "content" : "@OakBot test",
+      "id" : 77539940,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 38259191,
+      "parent_id" : 38259179,
+      "message_edits" : 1,
+      "show_parent" : true
+    } ],
+    "t" : 77539943,
+    "d" : 5
   }
 }
 ```
