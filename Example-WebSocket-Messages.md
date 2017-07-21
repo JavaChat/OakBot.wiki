@@ -191,10 +191,27 @@ An event with an `event_type` of 8 gets broadcast to all rooms the user is in.  
 
 ```json
 {
-  "r145262" : {
-    "t" : 77537970,
-    "d" : 10
-  },
+  "r1" : {
+    "e" : [ {
+      "event_type" : 6,
+      "time_stamp" : 1493352001,
+      "content" : "<i>&quot;If you don&#39;t have confidence, you&#39;ll always find a way not to win&quot;</i> -Carl Lewis <a href=\"https://theysaidso.com/quote/4sjGQiAAZhY6jCxr6XcV1QeF/carl-lewis-if-you-dont-have-confidence-youll-always-find-a-way-not-to-win\" rel=\"nofollow noopener noreferrer\">(source)</a>",
+      "id" : 77380798,
+      "room_id" : 1,
+      "room_name" : "Sandbox",
+      "message_id" : 36846665,
+      "message_stars" : 3
+    } ],
+    "t" : 77380798,
+    "d" : 1
+  }
+}
+```
+
+# Messages moved to another room
+
+```json
+{
   "r1" : {
     "e" : [ {
       "event_type" : 19,
@@ -242,39 +259,6 @@ An event with an `event_type` of 8 gets broadcast to all rooms the user is in.  
     } ],
     "t" : 77537970,
     "d" : 10
-  }
-}
-```
-
-# Message was moved to another room
-
-```json
-{
-  "r1" : {
-    "e" : [ {
-      "event_type" : 19,
-      "time_stamp" : 1500339864,
-      "content" : "test",
-      "id" : 77383023,
-      "user_id" : 13379,
-      "user_name" : "Michael",
-      "room_id" : 1,
-      "room_name" : "Sandbox",
-      "message_id" : 38176379,
-      "moved" : true
-    }, {
-      "event_type" : 1,
-      "time_stamp" : 1500339884,
-      "content" : "&rarr; <i><a href=\"http://chat.stackoverflow.com/transcript/message/38176379#38176379\">1 message</a> moved to <a href=\"http://chat.stackoverflow.com/rooms/48058/trash\">Trash</a></i>",
-      "id" : 77383025,
-      "user_id" : 13379,
-      "user_name" : "Michael",
-      "room_id" : 1,
-      "room_name" : "Sandbox",
-      "message_id" : 38176382
-    } ],
-    "t" : 77383026,
-    "d" : 4
   }
 }
 ```
