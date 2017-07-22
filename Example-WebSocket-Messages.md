@@ -302,6 +302,64 @@ An event with an `event_type` of 8 gets broadcast to all rooms the user is in.  
 }
 ```
 
+# Messages moved from another room
+
+```json
+{
+  "r145262" : {
+    "e" : [ {
+      "event_type" : 20,
+      "time_stamp" : 1500669104,
+      "content" : "/shutdown",
+      "id" : 77554329,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 145262,
+      "room_name" : "Bot sandbox",
+      "message_id" : 38259178,
+      "moved" : true
+    }, {
+      "event_type" : 20,
+      "time_stamp" : 1500669106,
+      "content" : "Shutting down. See you later.",
+      "id" : 77554331,
+      "user_id" : 4258326,
+      "user_name" : "OakBot",
+      "room_id" : 145262,
+      "room_name" : "Bot sandbox",
+      "message_id" : 38259179,
+      "moved" : true
+    }, {
+      "event_type" : 20,
+      "time_stamp" : 1500669165,
+      "content" : "@OakBot test",
+      "id" : 77554333,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 145262,
+      "room_name" : "Bot sandbox",
+      "message_id" : 38259191,
+      "parent_id" : 38259179,
+      "message_edits" : 1,
+      "show_parent" : true,
+      "moved" : true
+    }, {
+      "event_type" : 1,
+      "time_stamp" : 1500687220,
+      "content" : "&larr; <i>3 messages moved from <a href=\"http://chat.stackoverflow.com/rooms/1/sandbox\">Sandbox</a></i>",
+      "id" : 77554335,
+      "user_id" : 13379,
+      "user_name" : "Michael",
+      "room_id" : 145262,
+      "room_name" : "Bot sandbox",
+      "message_id" : 38262772
+    } ],
+    "t" : 77554335,
+    "d" : 8
+  }
+}
+```
+
 # User entered room
 
 ```json
