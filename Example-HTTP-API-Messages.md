@@ -69,3 +69,39 @@
 * Events are sorted by timestamp.
 * The "message_edits" field is only present if the message has been edited.
 * The "message_stars" field is only present if the message has been starred.
+
+# Post message
+**Method:** POST
+
+**URI:** /chats/ROOM_ID/messages/new
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>text</td>
+<td>The message to post</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey</td>
+</tr>
+</table>
+
+**Response example**
+
+```json
+{
+  "id" : 38469011,
+  "time" : 1501724999
+}
+```
+**Notes**
+
+* Chat messages are formatted in Markdown.
+* Stack Overflow Chat will only recognize the Markdown formatting on messages that are not fixed-width and that do not exceed a single line of text (fixed-width messages are formatted in a monospace font; each line in a fixed-width message begins with four spaces)
+* Single-lined messages cannot be longer than 500 characters.
