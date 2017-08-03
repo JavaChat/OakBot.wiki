@@ -288,8 +288,8 @@ All responses are plain-text.  The responses are actually enclosed in double quo
     }
   ]
 }
+```
 
 **Notes:**
 
 * If the `email_hash` field is a hexadecimal string, it means the user uses the default gravatar image for their profile picture (they have not assigned a profile picture to their account). The gravatar image can be retrieved through this URL: `https://www.gravatar.com/avatar/HEX?d=identicon&s=128`
-```
