@@ -233,3 +233,63 @@ All responses are plain-text.  The responses are actually enclosed in double quo
 **Notes**
 
 * Messages older than 2 minutes cannot be deleted.
+
+# Get user info
+
+**Method:** POST
+
+**URI:** https://chat.stackoverflow.com/user/info
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>ids</td>
+<td>A comma-separated list of user IDs.</td>
+</tr>
+<tr>
+<td>roomId</td>
+<td>The room ID that the users are in.  This is needed because this method tells you if the user is a room owner.</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey</td>
+</tr>
+</table>
+
+**Response example:**
+
+```json
+{
+  "users" : [
+    {
+      "id" : 13379,
+      "name" : "Michael",
+      "email_hash" : "!https://i.stack.imgur.com/awces.jpg?s=128\u0026g=1",
+      "reputation" : 23145,
+      "is_moderator" : false,
+      "is_owner" : true,
+      "last_post" : 1501724997,
+      "last_seen" : 1501770855
+    },
+    {
+      "id" : 2764866,
+      "name" : "Wietlol",
+      "email_hash" : "f5166c4602a6deaf2accdc98c89e9b82",
+      "reputation" : 408,
+      "is_moderator" : false,
+      "is_owner" : null,
+      "last_post" : 1501769545,
+      "last_seen" : 1501771253
+    }
+  ]
+}
+
+**Notes:**
+
+* If the `email_hash` field is a hexadecimal string, it means the user uses the default gravatar image for their profile picture (they have not assigned a profile picture to their account). The gravatar image can be retrieved through this URL: `https://www.gravatar.com/avatar/HEX?d=identicon&s=128`
+```
