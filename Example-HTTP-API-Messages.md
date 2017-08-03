@@ -1,7 +1,67 @@
+# Authentication
+## Step 1: Get the fkey of the login page
+**Method:** GET
+
+**URI:** https://stackoverflow.com/users/login
+
+**Response**
+
+The response will be the HTML of the login page.  The fkey is located in a hidden form field.  It is a 32 character, hexadecimal value (it only contains numbers and the letters `a` through `f`).
+
+`<input type="hidden" name="fkey" value="FKEY">`
+
+## Step 2: Submit credentials
+**Method:** POST
+
+**URI:** https://stackoverflow.com/users/login
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>email</td>
+<td>The email address of the user.</td>
+</tr>
+<tr>
+<td>password</td>
+<td>The user's password.</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey.</td>
+</tr>
+</table>
+
+**Response**
+
+If an HTTP 302 response is returned, that means the login was *successful*.
+
+# Getting a chat room's fkey
+
+The "fkey" is a magical value that you need to interact with a chat room. It is different for every room and changes every time you login.
+
+**Method:** GET
+
+**URI:** https://chat.stackoverflow.com/rooms/ROOM_ID
+
+**Response**
+
+The response will be the HTML of the chat room page.  The fkey is located in a hidden form field.  It is a 32 character, hexadecimal value (it only contains numbers and the letters `a` through `f`).
+
+`<input id="fkey" name="fkey" type="hidden" value="FKEY" />`
+
+**Notes:**
+
+* You can tell if the user has permission to post messages in the room by looking for the `<textarea>` tag that is used by the end-user for typing in their messages.  If the tag is not present, it means the user cannot post messages to the room: `<textarea id="input"></textarea>`
+
 # Get latest messages
 **Method:** POST
 
-**URI:** /chats/ROOM_ID/events
+**URI:** https://chat.stackoverflow.com/chats/ROOM_ID/events
 
 **Parameters:**
 
@@ -73,7 +133,7 @@
 # Post message
 **Method:** POST
 
-**URI:** /chats/ROOM_ID/messages/new
+**URI:** https://chat.stackoverflow.com/chats/ROOM_ID/messages/new
 
 **Parameters:**
 
@@ -109,7 +169,7 @@
 # Edit message
 **Method:** POST
 
-**URI:** /chats/messages/MESSAGE_ID
+**URI:** https://chat.stackoverflow.com/chats/messages/MESSAGE_ID
 
 **Parameters:**
 
@@ -145,7 +205,7 @@ All responses are plain-text.  The responses are actually enclosed in double quo
 # Delete message
 **Method:** POST
 
-**URI:** /chats/messages/MESSAGE_ID/delete
+**URI:** https://chat.stackoverflow.com/chats/messages/MESSAGE_ID/delete
 
 **Parameters:**
 
