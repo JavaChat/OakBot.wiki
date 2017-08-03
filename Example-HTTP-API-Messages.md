@@ -105,3 +105,71 @@
 * Chat messages are formatted in Markdown.
 * Stack Overflow Chat will only recognize the Markdown formatting on messages that are not fixed-width and that do not exceed a single line of text (fixed-width messages are formatted in a monospace font; each line in a fixed-width message begins with four spaces)
 * Single-lined messages cannot be longer than 500 characters.
+
+# Edit message
+**Method:** POST
+
+**URI:** /chats/messages/MESSAGE_ID
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>text</td>
+<td>The updated message content</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey</td>
+</tr>
+</table>
+
+**Responses**
+
+All responses are plain-text.  The responses are actually enclosed in double quotes when received off the wire.
+
+* `"ok"`
+* `"This message has already been deleted and cannot be edited"`
+* `"It is too late to edit this message."`
+* `"You can only edit your own messages"`
+* An HTTP 302 response means the specified message ID is too large and hasn't ever been assigned to a message.
+
+**Notes**
+
+* Messages older than 2 minutes cannot be edited.
+
+# Delete message
+**Method:** POST
+
+**URI:** /chats/messages/MESSAGE_ID/delete
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey</td>
+</tr>
+</table>
+
+**Responses**
+
+All responses are plain-text.  The responses are actually enclosed in double quotes when received off the wire.
+
+* `"ok"`
+* `"This message has already been deleted."`
+* `"It is too late to delete this message"`
+* `"You can only delete your own messages"`
+* An HTTP 302 response means the specified message ID is too large and hasn't ever been assigned to a message.
+
+**Notes**
+
+* Messages older than 2 minutes cannot be deleted.
