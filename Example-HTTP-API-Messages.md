@@ -38,7 +38,7 @@ The response will be the HTML of the login page.  The fkey is located in a hidde
 
 **Response**
 
-If an HTTP 302 response is returned, that means the login was *successful*.
+If an HTTP 302 response is returned, that means the login was *successful*. The authentication tokens are stored in cookies, just as if you were logging in from a web browser.
 
 # Getting a chat room's fkey
 
