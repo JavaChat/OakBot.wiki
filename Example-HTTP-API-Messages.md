@@ -288,11 +288,9 @@ All responses are plain-text.  The responses are actually enclosed in double quo
 <td>roomId</td>
 <td>The room ID that the users are in.  This is needed because this method tells you if the user is a room owner.</td>
 </tr>
-<tr>
-<td>fkey</td>
-<td>The fkey</td>
-</tr>
 </table>
+
+\* fkey parameter is not needed
 
 **Response example:**
 
