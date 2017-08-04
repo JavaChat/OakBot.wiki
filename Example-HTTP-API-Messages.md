@@ -306,7 +306,7 @@ Gets a list of users that will receive a notification alert if they are mentione
 
 The response is an array of arrays.  Each sub-array contains the following information:
 
-`[USER_ID, "USER_NAME", TIME_OF_LAST_POST, UNKNOWN]`
+`[USER_ID, "USER_NAME", LAST_TIME_BROWSER_PINGED_THE_ROOM?, LAST_POST]`
 
 **Response example:**
 
