@@ -58,6 +58,39 @@ The response will be the HTML of the chat room page.  The fkey is located in a h
 
 * You can tell if the user has permission to post messages in the room by looking for the `<textarea>` tag that is used by the end-user for typing in their messages.  If the tag is not present, it means the user cannot post messages to the room: `<textarea id="input"></textarea>`
 
+# Getting a URI for connecting to the web socket
+
+**Method:** POST
+
+**URI:** https://chat.stackoverflow.com/ws-auth
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>roomid</td>
+<td>The room ID.</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey of the room.</td>
+</tr>
+</table>
+
+**Response example:**
+
+```json
+{"url" : "wss://chat.sockets.stackexchange.com/events/1/37526a6eb34a4229bf48a3a188b3d247"}
+```
+
+**Notes:**
+
+* You must added a parameter named `l` to the end of the URI in order for the web socket connection to work. The value of this parameter is the timestamp of the room's latest message (see "Get latest messages" method below).  For example: `wss://chat.sockets.stackexchange.com/events/1/37526a6eb34a4229bf48a3a188b3d247?l=1417005460`
+
 # Get latest messages
 **Method:** POST
 
