@@ -296,7 +296,31 @@ All responses are plain-text.  The responses are actually enclosed in double quo
 
 # Get "pingable" users
 
-TODO
+Gets a list of users that will receive a notification alert if they are mentioned (presumably).
+
+**Method:** GET
+
+**URI:** https://chat.stackoverflow.com/rooms/pingable/ROOM_ID
+
+**Response:**
+
+The response is an array of arrays.  Each sub-array contains the following information:
+
+`[USER_ID, "USER_NAME", TIME_OF_LAST_POST, UNKNOWN]`
+
+**Response example:**
+
+```json
+[
+  [871050, "Madara Uchiha", 1501806907, 1501762902],
+  [7035175, "Jenna Sloan", 1501806908, 1501786447],
+  [3441199, "Sayros", 1501806908, 1501769411],
+  [13379, "Michael", 1501806926, 1501769526],
+  [6707985, "geisterfurz007", 1501806926, 1501776474],
+  [3763850, "Gemtastic", 1501806926, 1500559606],
+  [4258326, "OakBot", 1501806934, 1501802068]
+]
+```
 
 # Get room info
 
