@@ -366,6 +366,8 @@ The response is an array of arrays.  Each sub-array contains the following infor
 
 # Leave all rooms
 
+**Method:** POST
+
 **URI:** https://chat.stackoverflow.com/chats/leave/all
 
 **Parameters:**
