@@ -324,12 +324,63 @@ The response is an array of arrays.  Each sub-array contains the following infor
 
 # Get room info
 
-TODO
+**Method:** GET
+
+**URI:** https://chat.stackoverflow.com/rooms/thumbs/ROOM_ID
+
+**Response example:**
+
+```json
+{
+  "id" : 1,
+  "name" : "Sandbox",
+  "description" : "Where you can play with regular chat features (except flagging) without upsetting anyone",
+  "isFavorite" : true,
+  "usage" : null,
+  "tags" : "\u003ca rel=\"noopener noreferrer\" class=\"tag\" href=\"http://stackoverflow.com/tags/sandbox/info\"\u003esandbox\u003c/a\u003e \u003ca rel=\"noopener noreferrer\" class=\"tag\" href=\"http://stackoverflow.com/tags/sandbox/info\"\u003esandbox\u003c/a\u003e"
+}
+```
 
 # Leave room
 
-TODO
+**Method:** POST
+
+**URI:** https://chat.stackoverflow.com/chats/leave/ROOM_ID
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>quiet</td>
+<td>Must be set to "true", otherwise it won't work.</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey</td>
+</tr>
+</table>
 
 # Leave all rooms
 
-TODO
+**URI:** https://chat.stackoverflow.com/chats/leave/all
+
+**Parameters:**
+
+<table>
+<tr>
+<th>Name</th>
+<th>Value</th>
+</tr>
+<tr>
+<td>quiet</td>
+<td>Must be set to "true", otherwise it won't work.</td>
+</tr>
+<tr>
+<td>fkey</td>
+<td>The fkey of any room you are currently connected to.</td>
+</tr>
+</table>
