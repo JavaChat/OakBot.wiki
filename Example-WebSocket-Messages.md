@@ -1,7 +1,5 @@
 # New message
 
-(event type = 1)
-
 ```json
 {
   "r1" : {
@@ -52,8 +50,6 @@
 ```
 
 # Message deleted
-
-(event type = 10)
 
 ```json
 {
@@ -395,6 +391,96 @@ An event with an `event_type` of 8 gets broadcast to all rooms the user is in.  
       "user_name" : "Michael",
       "room_id" : 1,
       "room_name" : "Sandbox"
+    } ],
+    "t" : 77380764,
+    "d" : 11
+  }
+}
+```
+
+# Room name and/or description changed
+
+Note that the "content" field begins with the new room name, followed by a slash, followed by the room description.
+
+```json
+{
+  "r19132" : {
+    "e" : [ {
+      "event_type" : 5,
+      "time_stamp" : 1503687307,
+      "content" : "Android Era with Kotlin and Java / Important: Read dos and don&#39;ts here: https://goo.gl/TQ5Gww . Mark this room as your favorite to stay in touch with! :)",
+      "id" : 78734364,
+      "user_id" : 3968793,
+      "user_name" : "ballBreaker",
+      "room_id" : 19132,
+      "room_name" : "Android Era with Kotlin and Java"
+    }],
+    "t" : 77380764,
+    "d" : 11
+  }
+}
+```
+
+# User invited you to join a room
+
+```json
+{
+  "r139" : {
+    "e" : [ {
+      "event_type" : 17,
+      "time_stamp" : 1502501805,
+      "content" : "<a href=\"/users/13379/michael\">Michael</a> has invited you to join <a href=\"/rooms/48058/trash\" target=\"_self\">Trash</a>. See your <a href=\"/rooms?tab=invited\">invitations</a>.",
+      "id" : 78285636,
+      "user_id" : 13379,
+      "target_user_id" : 4258326,
+      "user_name" : "Michael",
+      "room_id" : 48058,
+      "room_name" : "Trash"
+    }],
+    "t" : 77380764,
+    "d" : 11
+  }
+}
+```
+
+# Event announcement
+
+```json
+{
+  "r1" : {
+    "e" : [ {
+      "event_type" : 14,
+      "time_stamp" : 1502408842,
+      "content" : "An event is starting in 12 minutes in <a href=\"/rooms/138515/friends-family\">Friends &amp; Family</a> - &quot;Songs&quot;",
+      "id" : 78241112,
+      "user_id" : -2,
+      "user_name" : "Feeds",
+      "room_id" : 138515,
+      "room_name" : "Friends & Family"
+    }],
+    "t" : 77380764,
+    "d" : 11
+  }
+}
+```
+
+# User made room owner
+
+The "user_name" and "user_id" fields refer to the person who is doing the promoting.  The "target_user_id" field is the new room owner.
+
+```json
+{
+  "r138515" : {
+    "e" : [ {
+      "event_type" : 15,
+      "time_stamp" : 1501853150,
+      "content" : "Access now owner",
+      "id" : 78026296,
+      "user_id" : 2585989,
+      "target_user_id" : 6315209,
+      "user_name" : "AmeeJoshi",
+      "room_id" : 138515,
+      "room_name" : "Room for Amee Joshi and Chewbacco Cat"
     } ],
     "t" : 77380764,
     "d" : 11
