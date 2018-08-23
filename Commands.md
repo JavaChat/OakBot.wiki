@@ -201,7 +201,7 @@ Retrieves definitions from urbandictionary.com.
 
 ## /wadu
 
- Toggles a filter that makes Oak speak in Waku Hek.
+ Toggles a filter that makes Oak speak in Wadu Hek.
 
 ## /wiki
 
