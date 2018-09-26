@@ -219,7 +219,7 @@ Sends a reply message when someone mentions the bot's name.
 
 ## morn
 
-Replies to "good morning" messages. Responds to the following greetings: good morning, morning, morno, morn
+Replies to "good morning" messages. Responds to the following greetings: good morning, morning, morn
 
 ## wave
 
