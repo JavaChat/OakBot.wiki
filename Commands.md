@@ -25,6 +25,8 @@ Displays the scores from an Advent of Code private leaderboard. Only works durin
  * `/advent` - Displays the default leaderboard that is assigned to the current room.
  * `/advent 12345` - Displays the leaderboard with ID 12345.
 
+**Aliases:** `aoc`
+
 ## /afk
 
 Allows users to mark themselves as "away from the keyboard". If the user is mentioned in chat, Oak will post a message saying that the user is away. As soon as the user posts a message, Oak will welcome them back and remove their "away" status. "Away" status spans all chat rooms the user has joined.
