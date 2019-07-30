@@ -52,6 +52,17 @@ Displays word definitions from the dictionary. Definitions are retrieved from Me
 
  * `/define steganography` - Displays the definition for "steganography".
 
+## /ed
+
+Displays items from the book "Effective Debugging, 66 Specific Ways to Debug Software and Systems" by Diomidis Spinellis.
+
+**Examples:**
+
+ * `/ed !list` - Lists all items.
+ * `/ed !random` - Displays a random item.
+ * `/ed 5` - Displays item #5.
+ * `/ed automate` - Displays all items that contain the keyword "automate".
+
 ## /ej
 
 Displays items from the book "Effective Java, Third Edition" by Joshua Bloch.
