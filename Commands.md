@@ -128,6 +128,15 @@ Displays class documentation from the Javadocs. If more than one class or method
 
 **Aliases:** `javadocs`
 
+## /juicebox
+
+Posts a modified version of a user's profile picture, showing them drinking from a juice box (https://juiceboxify.me).
+
+**Examples:**
+
+ * `/juicebox` - Posts the picture of the user who sent the command.
+ * `/juicebox Michael` - Finds a user named "Michael" in the current chat room and posts their picture.
+
 ## /learn
 
 Teaches the bot a new command.
