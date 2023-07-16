@@ -16,17 +16,6 @@ Simulates a magic 8-ball.
 
 Displays information about this bot.
 
-## /advent
-
-Displays the scores from an Advent of Code private leaderboard. Only works during the month of December.
-
-**Examples:**
-
- * `/advent` - Displays the default leaderboard that is assigned to the current room.
- * `/advent 12345` - Displays the leaderboard with ID 12345.
-
-**Aliases:** `aoc`
-
 ## /afk
 
 Allows users to mark themselves as "away from the keyboard". If the user is mentioned in chat, Oak will post a message saying that the user is away. As soon as the user posts a message, Oak will welcome them back and remove their "away" status. "Away" status spans all chat rooms the user has joined.
@@ -37,6 +26,17 @@ Allows users to mark themselves as "away from the keyboard". If the user is ment
  * `/afk Feeding the dog.` - Marks the user as "away" and provides an away message that Oak will post if the user is mentioned in chat.
 
 **Aliases:** `brb`
+
+## /aoc
+
+Displays the scores from an Advent of Code private leaderboard. Announces when members of the leaderboard complete puzzles. Only works during the month of December.
+
+**Examples:**
+
+ * `/aoc` - Displays the default leaderboard that is assigned to the current room.
+ * `/aoc 12345` - Displays the leaderboard with ID 12345.
+
+**Aliases:** `advent`
 
 ## /cat
 
@@ -235,6 +235,14 @@ Displays a one-box for a Wikipedia page.
 
 # Listeners
 
+## chatgpt
+
+Allows the user to have a conversation with ChatGPT by mentioning the bot in chat.
+
+## explainxkcd
+
+Posts an explanation of an XKCD comic whenever one is posted to the room by a system bot. Content scraped from explainxkcd.com.
+
 ## mention
 
 Sends a reply message when someone mentions the bot's name.
@@ -250,3 +258,17 @@ Replies to "good morning" messages. Responds to the following greetings: good mo
 ## welcome
 
 Welcomes new users to the chat room. If a welcome message is defined for this room, users with a reputation less than 1000 will receive a welcome message the first time they post a message.
+
+# Tasks
+
+## fotd
+
+Posts a fact every day at 12pm from refdesk.com.
+
+## healthmonitor
+
+Makes the bot post messages such as "coughs" and "sneezes" based on the number of pending security updates the server has.
+
+## qotd
+
+Posts a quote every day at 12am from slashdot.org.
