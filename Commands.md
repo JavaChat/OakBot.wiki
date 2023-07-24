@@ -18,7 +18,7 @@ Displays information about this bot.
 
 ## /afk
 
-Allows users to mark themselves as "away from the keyboard". If the user is mentioned in chat, Oak will post a message saying that the user is away. As soon as the user posts a message, Oak will welcome them back and remove their "away" status. "Away" status spans all chat rooms the user has joined.
+Allows users to mark themselves as "away". If the user is mentioned in chat, Oak will post a message saying that the user is away. As soon as the user posts a message, Oak will welcome them back and remove their "away" status. "Away" status spans all chat rooms the user has joined.
 
 **Examples:**
 
@@ -29,7 +29,7 @@ Allows users to mark themselves as "away from the keyboard". If the user is ment
 
 ## /aoc
 
-Displays the scores from an Advent of Code private leaderboard. Announces when members of the leaderboard complete puzzles. Only works during the month of December.
+Displays scores from Advent of Code leaderboards, and announces when members complete puzzles. Only enabled during the month of December.
 
 **Examples:**
 
@@ -40,13 +40,13 @@ Displays the scores from an Advent of Code private leaderboard. Announces when m
 
 ## /cat
 
-Displays a random cat picture. :3 Images from thecatapi.com.
+Displays a cat GIF. :3 Images from thecatapi.com.
 
 **Aliases:** `meow`
 
 ## /define
 
-Displays word definitions from the dictionary. Definitions are retrieved from Merriam-Webster's dictionary API (http://www.dictionaryapi.com/).
+Displays word definitions from the dictionary. Definitions are retrieved from Merriam-Webster's dictionary API (dictionaryapi.com).
 
 **Examples:**
 
@@ -78,11 +78,11 @@ Displays items from the book "Effective Java, Third Edition" by Joshua Bloch.
 
 ## /facepalm
 
-Displays a facepalm gif. Images from tenor.com.
+Displays a facepalm GIF. Images from tenor.com.
 
 ## /fatcat
 
-Displays a random fat cat.
+Displays a fat cat.
 
 **Examples:**
 
@@ -130,24 +130,29 @@ Displays class documentation from the Javadocs. If more than one class or method
 
 ## /juicebox
 
-Posts a modified version of a user's profile picture, showing them drinking from a juice box (https://juiceboxify.me).
+Posts a modified version of a user's profile picture showing them drinking from a juice box. Images from juiceboxify.me.
 
 **Examples:**
 
- * `/juicebox` - Posts the picture of the user who sent the command.
- * `/juicebox Michael` - Finds a user named "Michael" in the current chat room and posts their picture.
+ * `/juicebox` - Juiceboxifies the picture of the user who sent the command.
+ * `/juicebox Michael` - Finds a user named "Michael" in the current chat room and juiceboxifies their picture.
 
 ## /learn
 
-Teaches the bot a new command.
+Creates a new command.
 
 **Examples:**
 
  * `/learn happy :)` - Creates a command called "happy" which outputs ":)" when invoked.
+ * `/learn complement {0} is awesome!` - Creates a command called "complement" which has a parameter.
 
 ## /react
 
-Displays a reaction gif. Images from replygif.net.
+Displays a reaction GIF. Images from replygif.net.
+
+**Examples:**
+
+ * `/react happy` - Displays a "happy" GIF.
 
 **Aliases:** `reaction`
 
@@ -175,11 +180,11 @@ Terminates the bot (admins only).
 
 ## /summon
 
-Makes the bot join another room. At least 2 user(s) are needed to summon Oak to a room.
+Makes the bot join another room. At least 2 user(s) are needed to summon the bot to a room.
 
 **Examples:**
 
- * `/summon 139` - Makes Oak join the room with ID 139.
+ * `/summon 139` - Makes the bot join the room with ID 139.
 
 **Aliases:** `join`
 
@@ -193,7 +198,7 @@ Displays the description of a StackOverflow tag.
 
 ## /unlearn
 
-Makes the bot forget a learned command.
+Deletes a learned command.
 
 **Examples:**
 
@@ -203,12 +208,12 @@ Makes the bot forget a learned command.
 
 ## /unsummon
 
-Makes the bot leave a room.
+Makes the bot leave a room. Rooms which are designated as "home" rooms cannot be left.
 
 **Examples:**
 
- * `/unsummon` - Makes Oak leave the current room.
- * `/unsummon 139` - Makes Oak leave the room with ID 139.
+ * `/unsummon` - Makes the bot leave the current room.
+ * `/unsummon 139` - Makes the bot leave the room with ID 139.
 
 **Aliases:** `leave`
 
@@ -237,11 +242,11 @@ Displays a one-box for a Wikipedia page.
 
 ## chatgpt
 
-Allows the user to have a conversation with ChatGPT by mentioning the bot in chat.
+Allows the user to have a conversation with ChatGPT. Mentioning the bot will start a conversation. The last 0 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
 
 ## explainxkcd
 
-Posts an explanation of an XKCD comic whenever one is posted to the room by a system bot. Content scraped from explainxkcd.com.
+Posts an explanation of an XKCD comic whenever one is posted to the room by a system bot. Content from explainxkcd.com.
 
 ## mention
 
@@ -253,7 +258,7 @@ Replies to "good morning" messages. Responds to the following greetings: good mo
 
 ## wave
 
- Responds to any users who post the "wave" emoticon: o/ or \o. Will only wave once every 5 minutes at most.
+ Responds with the opposite "wave" emoticon when a user waves: o/ or \o. Will only wave once every 5 minutes at most.
 
 ## welcome
 
@@ -263,12 +268,12 @@ Welcomes new users to the chat room. If a welcome message is defined for this ro
 
 ## fotd
 
-Posts a fact every day at 12pm from refdesk.com.
+Posts a fact every day. Facts are from refdesk.com. Fact is posted at 12:00 server time to all non-quiet rooms.
 
 ## healthmonitor
 
-Makes the bot post messages such as "coughs" and "sneezes" based on the number of pending security updates the server has.
+Makes the bot "cough" when the server has pending security updates. The bot will start coughing when there are 10 or more pending updates. It will cough more frequently the more updates there are.
 
 ## qotd
 
-Posts a quote every day at 12am from slashdot.org.
+Posts a quote every day. Quotes are from slashdot.org. Quote is posted at 0:00 server time to all non-quiet rooms.
