@@ -242,7 +242,7 @@ Displays a one-box for a Wikipedia page.
 
 ## chatgpt
 
-Allows the user to have a conversation with ChatGPT. Mentioning the bot will start a conversation. The last 0 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
+Allows the user to have a conversation with ChatGPT. Mentioning the bot will invoke a response from ChatGPT. The last 10 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
 
 ## explainxkcd
 
