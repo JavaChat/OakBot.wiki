@@ -52,6 +52,17 @@ Displays word definitions from the dictionary. Definitions are retrieved from Me
 
  * `/define steganography` - Displays the definition for "steganography".
 
+## /delete
+
+Deletes a message the has bot posted. Only messages posted within the last 2 minutes can be deleted.
+
+**Examples:**
+
+ * `/delete 123456` - Deletes the message with ID 123456.
+ * `/delete https://chat.stackexchange.com/transcript/message/123456#123456` - Message permalinks can also be passed into this command, making it easier to delete a message quickly.
+
+**Aliases:** `del`, `rm`
+
 ## /ed
 
 Displays items from the book "Effective Debugging, 66 Specific Ways to Debug Software and Systems" by Diomidis Spinellis.
@@ -242,7 +253,7 @@ Displays a one-box for a Wikipedia page.
 
 ## chatgpt
 
-Allows the user to have a conversation with ChatGPT. Mentioning the bot will invoke a response from ChatGPT. The last 10 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
+Allows the user to have a conversation with ChatGPT. Mentioning the bot will invoke a response from ChatGPT. The last 0 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
 
 ## explainxkcd
 
