@@ -12,6 +12,14 @@ Simulates a magic 8-ball.
 
  * `/8ball Is Java the best?`
 
+## /abbr
+
+Retrieves abbreviation definitions from abbreviations.com.
+
+**Examples:**
+
+ * `/abbr asap` - Displays the 10 most popular definitions for "asap".
+
 ## /about
 
 Displays information about this bot.
@@ -44,6 +52,14 @@ Displays a cat GIF. :3 Images from thecatapi.com.
 
 **Aliases:** `meow`
 
+## /convert
+
+Performs a unit conversion.
+
+**Examples:**
+
+ * `/convert 5 km in miles` - Displays how many miles are in 5 kilometers.
+
 ## /define
 
 Displays word definitions from the dictionary. Definitions are retrieved from Merriam-Webster's dictionary API (dictionaryapi.com).
@@ -54,7 +70,7 @@ Displays word definitions from the dictionary. Definitions are retrieved from Me
 
 ## /delete
 
-Deletes a message the has bot posted. Only messages posted within the last 2 minutes can be deleted.
+Deletes a message the bot has posted. Only messages posted within the last 2 minutes can be deleted.
 
 **Examples:**
 
@@ -87,6 +103,14 @@ Displays items from the book "Effective Java, Third Edition" by Joshua Bloch.
 
 **Aliases:** `bloch`
 
+## /explain
+
+Explains a common idiom using phrases.com.
+
+**Examples:**
+
+ * `/explain eat my shorts` - Displays an explanation of the given phrase.
+
 ## /facepalm
 
 Displays a facepalm GIF. Images from tenor.com.
@@ -101,6 +125,10 @@ Displays a fat cat.
  * `/fatcat list` - Lists all fat cats.
  * `/fatcat add URL` - Adds a fat cat.
  * `/fatcat delete URL` - Deletes a fat cat.
+
+## /grammar
+
+Checks a sentence for grammar using grammar.com
 
 ## /groot
 
@@ -124,6 +152,15 @@ Displays information about HTTP status codes and methods. Descriptions come from
  * `/http 200` - Displays the description for the HTTP 200 status code.
  * `/http GET` - Displays the description for the HTTP GET method.
  * `/http 200 2` - Displays paragraph 2 from the description of HTTP 200.
+
+## /imagine
+
+Creates images using OpenAI's DALL·E.
+
+**Examples:**
+
+ * `/imagine a cute Java programmer` - Generates an image using the given prompt.
+ * `/imagine https://example.com/image.png` - Generates an image variation using the given image as input. Image must be a PNG.
 
 ## /javadoc
 
@@ -253,7 +290,7 @@ Displays a one-box for a Wikipedia page.
 
 ## chatgpt
 
-Allows the user to have a conversation with ChatGPT. Mentioning the bot will invoke a response from ChatGPT. The last 0 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
+Allows the user to have a conversation with ChatGPT. Mentioning the bot will invoke a response from ChatGPT. The last 10 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
 
 ## explainxkcd
 
