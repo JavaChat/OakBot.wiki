@@ -212,7 +212,7 @@ Displays a reaction GIF. Images from replygif.net.
 
 ## /remind
 
-Reminds you about something. Syntax: <REMINDER> in <NUM> [hour|minute]
+Reminds you about something. Syntax: &lt;REMINDER&gt; in &lt;NUM&gt; [hour|minute]
 
 **Examples:**
 
