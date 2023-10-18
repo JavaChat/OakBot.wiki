@@ -329,6 +329,10 @@ Displays a one-box for a Wikipedia page.
 
 Allows the user to have a conversation with ChatGPT. Mentioning the bot will invoke a response from ChatGPT. The last 10 messages in the chat room are sent to the ChatGPT servers for context. Under certain conditions, the bot will also periodically post a message from ChatGPT on its own.
 
+## dadjoke
+
+Responds to sentences that start with "I am [blank]". Responds once every 30 minutes per room at most.
+
 ## explainxkcd
 
 Posts an explanation of an XKCD comic whenever one is posted to the room by a system bot. Content from explainxkcd.com.
