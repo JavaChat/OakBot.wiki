@@ -46,6 +46,12 @@ Displays scores from Advent of Code leaderboards, and announces when members com
 
 **Aliases:** `advent`
 
+## /bird
+
+Displays an image of a bird. Images from shibe.online.
+
+**Aliases:** `birb`
+
 ## /cat
 
 Displays a cat GIF. :3 Images from thecatapi.com.
@@ -70,7 +76,7 @@ Displays word definitions from the dictionary. Definitions are retrieved from Me
 
 ## /delete
 
-Deletes a message the bot has posted. Only messages posted within the last 2 minutes can be deleted.
+Deletes a message the has bot posted. Only messages posted within the last 2 minutes can be deleted. Messages can also be deleted by replying to the message you want to delete with this command's name or one of its aliases as the message content.
 
 **Examples:**
 
@@ -204,6 +210,22 @@ Displays a reaction GIF. Images from replygif.net.
 
 **Aliases:** `reaction`
 
+## /remind
+
+Reminds you about something. Syntax: <REMINDER> in <NUM> [hour|minute]
+
+**Examples:**
+
+ * `/remind do the laundry in 2 hours` - Sends the user a reminder in 2 hours.
+
+## /rhyme
+
+Finds words that rhyme with the given word. Results are from rhymes.com.
+
+**Examples:**
+
+ * `/rhyme code` - Displays words that rhyme with "code".
+
 ## /roll
 
 Rolls a variable-sided die or makes a choice.
@@ -217,6 +239,12 @@ Rolls a variable-sided die or makes a choice.
 ## /rollover
 
  Toggles a filter that makes all the letters in the messages Oak posts look like they are upside down.
+
+## /shiba
+
+Displays an image of a shiba inu dog. Images from shibe.online.
+
+**Aliases:** `woof`
 
 ## /shrug
 
@@ -243,6 +271,15 @@ Displays the description of a StackOverflow tag.
 **Examples:**
 
  * `/tag mvc` - Displays the description of the "mvc" tag.
+
+## /timeout
+
+Stops the bot from responding to incoming messages (admins only). Will still respond to messages from admin users.
+
+**Examples:**
+
+ * `/timeout 10` - Timeout for 10 minutes.
+ * `/timeout cancel` - Ends the timeout early.
 
 ## /unlearn
 
