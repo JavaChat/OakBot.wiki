@@ -58,6 +58,12 @@ Displays a cat GIF. :3 Images from thecatapi.com.
 
 **Aliases:** `meow`
 
+## /coffee
+
+Displays a coffee-related image. Images from coffee.alexflipnote.dev.
+
+**Aliases:** `KAFFEEZEIT`
+
 ## /convert
 
 Performs a unit conversion.
@@ -132,6 +138,17 @@ Displays a fat cat.
  * `/fatcat add URL` - Adds a fat cat.
  * `/fatcat delete URL` - Deletes a fat cat.
 
+## /fish
+
+Allows users to fish 🐟. The fish are from the game "Hades".
+
+**Examples:**
+
+ * `/fish` - Throws in or pulls up the fishing line. Users must wait until their line quivers before pulling up their line in order to get a fish.
+ * `/fish inv` - Displays the user's inventory of caught fish.
+ * `/fish status` - Displays the status of the user's fishing line.
+ * `/fish release bass` - Releases a fish back into the wild.
+
 ## /grammar
 
 Checks a sentence for grammar using grammar.com
@@ -199,6 +216,14 @@ Creates a new command.
 
  * `/learn happy :)` - Creates a command called "happy" which outputs ":)" when invoked.
  * `/learn complement {0} is awesome!` - Creates a command called "complement" which has a parameter.
+
+## /mood
+
+Set's the bot's "mood" for ChatGPT interactions. One word adjectives only. Moods are defined per-room.
+
+**Examples:**
+
+ * `/mood grumpy` - Makes the bot grumpy.
 
 ## /react
 
@@ -280,6 +305,8 @@ Stops the bot from responding to incoming messages (admins only). Will still res
 
  * `/timeout 10` - Timeout for 10 minutes.
  * `/timeout cancel` - Ends the timeout early.
+
+**Aliases:** `shutup`
 
 ## /unlearn
 
