@@ -148,6 +148,7 @@ Allows users to fish 🐟. The fish are from the game "Hades".
  * `/fish inv` - Displays the user's inventory of caught fish.
  * `/fish status` - Displays the status of the user's fishing line.
  * `/fish release bass` - Releases a fish back into the wild.
+ * `/fish again` - Pulls up the line and then throws it back again.
 
 ## /grammar
 
@@ -178,12 +179,14 @@ Displays information about HTTP status codes and methods. Descriptions come from
 
 ## /imagine
 
-Creates images using OpenAI's DALL·E.
+Creates images using OpenAI's DALL·E and Stability.ai. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [dall-e-2, dall-e-3, si-core, sd3, sd3-turbo]
 
 **Examples:**
 
- * `/imagine a cute Java programmer` - Generates an image using the given prompt.
- * `/imagine https://example.com/image.png` - Generates an image variation using the given image as input. Image must be a PNG.
+ * `/imagine a cute Java programmer` - Generates an image using DALL·E 3.
+ * `/imagine https://example.com/image.png` - Generates a variation of the given image using DALL·E 2. Image must be a PNG, JPEG, or GIF.
+ * `/imagine https://example.com/sheep.png A sheep wearing sunglasses` - Modifies an image using Stable Diffusion 3.0.
+ * `/imagine si-core A funny cat` - Include the model ID at the beginning of the message to define which model to use.
 
 ## /javadoc
 
@@ -337,6 +340,15 @@ Retrieves definitions from urbandictionary.com.
 
  * `/urban brah` - Displays the top definition for "brah".
  * `/urban brah 2` - Displays the second most popular definition for "brah".
+
+## /video
+
+Creates videos using Stable Diffusion Video (admins only). Due to the time it takes to generate a video, this command may take several minutes to execute.
+
+**Examples:**
+
+ * `/video a cute Java programmer walking on the beach` - Generates an image using Stable Diffusion 3.0, and then animates it.
+ * `/video https://example.com/photo.jpg` - Creates a video from the given image.
 
 ## /wadu
 
