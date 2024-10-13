@@ -228,6 +228,18 @@ Set's the bot's "mood" for ChatGPT interactions. One word adjectives only. Moods
 
  * `/mood grumpy` - Makes the bot grumpy.
 
+## /phish
+
+Allows users to phish 📧.
+
+**Examples:**
+
+ * `/phish` - Starts a phishing campaign or checks your inbox if you have a new message.
+ * `/phish inbox` - Displays the user's old emails.
+ * `/phish status` - Displays the status of the user's phishing campaign.
+ * `/phish delete Gmail password` - Deletes one of your emails.
+ * `/phish again` - Checks your inbox for new messages, and starts another phishing campaign.
+
 ## /react
 
 Displays a reaction GIF. Images from replygif.net.
@@ -284,7 +296,7 @@ Terminates the bot (admins only).
 
 ## /summon
 
-Makes the bot join another room. At least 2 user(s) are needed to summon the bot to a room.
+Makes the bot join another room. Only room owners can make the bot join a room.
 
 **Examples:**
 
