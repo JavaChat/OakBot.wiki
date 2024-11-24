@@ -240,15 +240,17 @@ Allows users to phish 📧.
  * `/phish delete Gmail password` - Deletes one of your emails.
  * `/phish again` - Checks your inbox for new messages, and starts another phishing campaign.
 
+## /quota
+
+Displays the invoking user's usage quota for rate-limited functions.
+
 ## /react
 
-Displays a reaction GIF. Images from replygif.net.
+Displays a random GIF. Images from giphy.com.
 
 **Examples:**
 
  * `/react happy` - Displays a "happy" GIF.
-
-**Aliases:** `reaction`
 
 ## /remind
 
