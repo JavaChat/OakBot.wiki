@@ -46,12 +46,6 @@ Displays scores from Advent of Code leaderboards, and announces when members com
 
 **Aliases:** `advent`
 
-## /bird
-
-Displays an image of a bird. Images from shibe.online.
-
-**Aliases:** `birb`
-
 ## /cat
 
 Displays a cat GIF. :3 Images from thecatapi.com.
@@ -188,6 +182,14 @@ Creates images using OpenAI's DALL·E and Stability.ai. Users can make 1 request
  * `/imagine https://example.com/sheep.png A sheep wearing sunglasses` - Modifies an image using Stable Diffusion 3.0.
  * `/imagine si-core A funny cat` - Include the model ID at the beginning of the message to define which model to use.
 
+## /imagine-exact
+
+Creates images using OpenAI's DALL·E and Stability.ai, but tells the AI not to revise the prompt. DALL·E 3 uses AI to embellish the prompt. When using this model, this command instructs the AI not to revise the prompt. May not work consistently. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [dall-e-2, dall-e-3, si-core, sd3, sd3-turbo]
+
+**Examples:**
+
+ * `/imagine-exact a cute Java programmer` - Generates an image using DALL·E 3 using that exact prompt.
+
 ## /javadoc
 
 Displays class documentation from the Javadocs. If more than one class or method matches the query, then a list of choices is displayed. Queries are case-insensitive.
@@ -282,12 +284,6 @@ Rolls a variable-sided die or makes a choice.
 
  Toggles a filter that makes all the letters in the messages Oak posts look like they are upside down.
 
-## /shiba
-
-Displays an image of a shiba inu dog. Images from shibe.online.
-
-**Aliases:** `woof`
-
 ## /shrug
 
  Displays a "shrug" emoticon.
@@ -355,15 +351,6 @@ Retrieves definitions from urbandictionary.com.
  * `/urban brah` - Displays the top definition for "brah".
  * `/urban brah 2` - Displays the second most popular definition for "brah".
 
-## /video
-
-Creates videos using Stable Diffusion Video (admins only). Due to the time it takes to generate a video, this command may take several minutes to execute.
-
-**Examples:**
-
- * `/video a cute Java programmer walking on the beach` - Generates an image using Stable Diffusion 3.0, and then animates it.
- * `/video https://example.com/photo.jpg` - Creates a video from the given image.
-
 ## /wadu
 
  Toggles a filter that makes Oak speak in Wadu Hek.
@@ -396,7 +383,11 @@ Sends a reply message when someone mentions the bot's name.
 
 ## morn
 
-Replies to "good morning" messages. Responds to the following greetings: good morning, morning, morn
+Replies to "good morning" messages. Responds to the following greetings: good morning, good mourning, good moaning, goat morning, goat mourning, goat moaning, morning, morn, (?i)yee+
+
+## unitconversion
+
+Checks every message posted to the chat for units of measurement and then converts those units to other units. Supports the following units: celcius, fahrenheit, kelvin, kilometers, miles, meters, feet, centimeters, inches, kilograms, pounds, stone
 
 ## wave
 
