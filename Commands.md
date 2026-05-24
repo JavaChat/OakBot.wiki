@@ -85,6 +85,12 @@ Deletes a message the has bot posted. Only messages posted within the last 2 min
 
 **Aliases:** `del`, `rm`
 
+## /dog
+
+Displays a dog GIF. :3 Images from thedogapi.com.
+
+**Aliases:** `woof`
+
 ## /ed
 
 Displays items from the book "Effective Debugging, 66 Specific Ways to Debug Software and Systems" by Diomidis Spinellis.
@@ -173,22 +179,22 @@ Displays information about HTTP status codes and methods. Descriptions come from
 
 ## /imagine
 
-Creates images using OpenAI's DALL·E and Stability.ai. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [dall-e-2, dall-e-3, si-core, sd3, sd3-turbo]
+Creates images using OpenAI and Stability.ai. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2, si-core, sd3, sd3-turbo]
 
 **Examples:**
 
- * `/imagine a cute Java programmer` - Generates an image using DALL·E 3.
+ * `/imagine a cute Java programmer` - Generates an image using gpt-image-1-mini.
  * `/imagine https://example.com/image.png` - Generates a variation of the given image using DALL·E 2. Image must be a PNG, JPEG, or GIF.
  * `/imagine https://example.com/sheep.png A sheep wearing sunglasses` - Modifies an image using Stable Diffusion 3.0.
  * `/imagine si-core A funny cat` - Include the model ID at the beginning of the message to define which model to use.
 
 ## /imagine-exact
 
-Creates images using OpenAI's DALL·E and Stability.ai, but tells the AI not to revise the prompt. DALL·E 3 uses AI to embellish the prompt. When using this model, this command instructs the AI not to revise the prompt. May not work consistently. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [dall-e-2, dall-e-3, si-core, sd3, sd3-turbo]
+Creates images using OpenAI and Stability.ai, but tells the AI not to revise the prompt. DALL·E 3 uses AI to embellish the prompt. When using this model, this command instructs the AI not to revise the prompt. May not work consistently. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2, si-core, sd3, sd3-turbo]
 
 **Examples:**
 
- * `/imagine-exact a cute Java programmer` - Generates an image using DALL·E 3 using that exact prompt.
+ * `/imagine-exact dall-e-3 a cute Java programmer` - Generates an image using DALL·E 3 using that exact prompt.
 
 ## /javadoc
 
@@ -387,7 +393,7 @@ Replies to "good morning" messages. Responds to the following greetings: good mo
 
 ## unitconversion
 
-Checks every message posted to the chat for units of measurement and then converts those units to other units. Supports the following units: celcius, fahrenheit, kelvin, kilometers, miles, meters, feet, centimeters, inches, kilograms, pounds, stone
+Checks every message posted to the chat for units of measurement and then converts those units to other units. Supports the following units: celcius, fahrenheit, kelvin, rankine, kilometers, miles, meters, feet, centimeters, inches, kilograms, pounds, tons, stone
 
 ## wave
 
