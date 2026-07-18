@@ -76,7 +76,7 @@ Displays word definitions from the dictionary. Definitions are retrieved from Me
 
 ## /delete
 
-Deletes a message the has bot posted. Only messages posted within the last 2 minutes can be deleted. Messages can also be deleted by replying to the message you want to delete with this command's name or one of its aliases as the message content.
+Deletes a message the bot has posted. Only messages posted within the last 2 minutes can be deleted. Messages can also be deleted by replying to the message you want to delete with this command's name or one of its aliases as the message content.
 
 **Examples:**
 
@@ -195,6 +195,14 @@ Creates images using OpenAI and Stability.ai, but tells the AI not to revise the
 **Examples:**
 
  * `/imagine-exact dall-e-3 a cute Java programmer` - Generates an image using DALL·E 3 using that exact prompt.
+
+## /imagine-vague
+
+Creates images using AI, using an embellished prompt written by AI. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2, si-core, sd3, sd3-turbo]
+
+**Examples:**
+
+ * `/imagine-vague friiday` - Generates a prompt based on the word "friiday", and creates an image from that generated prompt.
 
 ## /javadoc
 
