@@ -316,6 +316,12 @@ Makes the bot join another room. Only room owners can make the bot join a room.
 
 **Aliases:** `join`
 
+## /support
+
+How to support Oak.
+
+**Aliases:** `donate`
+
 ## /tag
 
 Displays the description of a StackOverflow tag.
