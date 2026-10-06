@@ -188,6 +188,15 @@ Creates images using OpenAI and Stability.ai. Users can make 1 requests per day.
  * `/imagine https://example.com/sheep.png A sheep wearing sunglasses` - Modifies an image using Stable Diffusion 3.0.
  * `/imagine si-core A funny cat` - Include the model ID at the beginning of the message to define which model to use.
 
+## /imagine-context
+
+Creates an image based on the latest 10 messages in the chat room using OpenAI and Stability.ai. Users can make 1 requests per day. Supported models: [gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2, si-core, sd3, sd3-turbo]
+
+**Examples:**
+
+ * `/imagine-context` - Generates an image using gpt-image-2.
+ * `/imagine-context gpt-image-2` - Include the model ID to define which model to use.
+
 ## /imagine-exact
 
 Creates images using OpenAI and Stability.ai, but tells the AI not to revise the prompt. DALL·E 3 uses AI to embellish the prompt. When using this model, this command instructs the AI not to revise the prompt. May not work consistently. Users can make 1 requests per day. Syntax: [model] [input image URL] [prompt]. Supported models: [gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2, si-core, sd3, sd3-turbo]
@@ -375,6 +384,19 @@ Retrieves definitions from urbandictionary.com.
 
  Toggles a filter that makes Oak speak in Wadu Hek.
 
+## /weather
+
+Displays weather information using wttr.in.
+
+**Examples:**
+
+ * `/weather paris` - Displays current weather in a given city.
+ * `/weather eiffel tower` - Landmarks supported.
+ * `/weather muc` - Three-letter airport codes supported.
+ * `/weather 94107` - Area codes supported.
+ * `/weather @stackoverflow.com` - Domain names supported.
+ * `/weather -78.46,106.79` - GPS coordinates supported.
+
 ## /wiki
 
 Displays a one-box for a Wikipedia page.
@@ -411,7 +433,7 @@ Checks every message posted to the chat for units of measurement and then conver
 
 ## wave
 
- Responds with the opposite "wave" emoticon when a user waves: o/ or \o. Will only wave once every 5 minutes at most.
+ Responds with the opposite "wave" emoticon when a user waves: o/ or \o
 
 ## welcome
 
